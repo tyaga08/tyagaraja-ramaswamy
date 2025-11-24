@@ -86,6 +86,7 @@
               </a>
             </td>
           </tr>
+
           <tr onmouseout="dpzlearn_stop()" onmouseover="dpzlearn_start()">
             <td style="padding:20px;width:0%;vertical-align:middle">
               <div class="one">
@@ -106,6 +107,30 @@
             <td style="padding:20px;width:75%;vertical-align:top">
               <a href="dh_parameters.html">
                 <projectname>DH parameters cheat sheet</projectname>
+              </a>
+            </td>
+          </tr>
+
+          <tr onmouseout="dpzlearn_stop()" onmouseover="dpzlearn_start()">
+            <td style="padding:20px;width:0%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='ROS2 wiki'><img src='../../../my_images/blog/ros2_wiki/ros2_logo.png'></div>
+                <img src='../../../my_images/blog/ros2_wiki/ros2_logo.png'>
+              </div>
+              <script type="text/javascript">
+                function dpzlearn_start() {
+                  document.getElementById('ROS2 wiki').style.opacity = "1";
+                }
+
+                function dpzlearn_stop() {
+                  document.getElementById('ROS2 wiki').style.opacity = "0";
+                }
+                dpzlearn_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:top">
+              <a href="ros2_wiki.html">
+                <projectname>ROS2 wiki</projectname>
               </a>
             </td>
           </tr>
